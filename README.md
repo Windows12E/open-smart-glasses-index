@@ -3,8 +3,9 @@
 > Structured JSON, CSV & Markdown hardware database tracking **28 AI smart glasses, waveguide AR eyewear, XR displays, and AI wearables**. Updated **2026-12-13**.
 
 **Interactive tools:**
-- [Interactive Smart Glasses Finder](https://fov44.com/finder/) — filter by confirmed Rx lens total cost, max weight in grams, HUD display vs camera-only, and budget
-- [Smart Glasses FoV Visual Simulator](https://fov44.com/fov-simulator/) · [Live Directory](https://fov44.com/) · [4-Way Compare](https://fov44.com/compare/) · [2027 Upcoming AR](https://fov44.com/releases/2027/) · [Methodology](https://fov44.com/methodology/)
+- [Prescription (Rx) & IPD Compatibility Checker](https://fov44.com/fit/) — check OD/OS Sphere, Cylinder, IPD & real frame + Rx checkout cost
+- [Phone, Steam Deck, Switch & Laptop Adapter Matrix](https://fov44.com/works-with/) — exact USB-C DP-Alt chains & charge-and-play hubs
+- [Optical Fitting Room](https://fov44.com/) · [True H×V FoV Simulator](https://fov44.com/fov-simulator/) · [Glasses Finder](https://fov44.com/finder/) · [4-Way Compare](https://fov44.com/compare/) · [Methodology](https://fov44.com/methodology/)
 
 ## Complete Smart Glasses & Wearables Spec Table (Sorted by Weight)
 
