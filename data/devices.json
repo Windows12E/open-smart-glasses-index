@@ -62,7 +62,7 @@
         "fovLabel": "25\u00b0 Dual Green HUD",
         "weightG": 36,
         "batteryHrs": 48,
-        "rxSupport": "Digital-surfaced Rx integrated into waveguide (-12.00 to +6.00)",
+        "rxSupport": "Digital-surfaced Rx integrated into waveguide (-12.00 to +12.00 SPH, -6.00 to +6.00 CYL)",
         "rxShort": "Built-in Rx",
         "optics": "Dual HAO 2.0 green micro-LED waveguides, 75% larger display area than G1, 1,200 nits",
         "compute": "Ultra-low-power dual-core MCU + Bluetooth 5.3 LE",
