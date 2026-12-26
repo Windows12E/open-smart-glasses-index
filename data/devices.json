@@ -1,6 +1,5 @@
 {
   "site": "FOV44",
-  "url": "https://fov44.com",
   "updatedDate": "2026-12-13",
   "count": 28,
   "units": [
@@ -36,8 +35,6 @@
       "summary": "Meta\u2019s first mainstream smart glasses with a full-color 600\u00d7600 monocular right-lens heads-up display paired in the box with the sEMG Meta Neural Band.",
       "differentiator": "Combines an unobtrusive 20\u00b0 full-color waveguide HUD with silent finger-pinch wrist control so you can read messages, live captions, and turn-by-turn maps without pulling out a phone.",
       "officialUrl": "https://www.meta.com/smart-glasses/",
-      "profileUrl": "https://fov44.com/unit/meta-ray-ban-display/",
-      "imageUrl": "https://fov44.com/images/units/meta-ray-ban-display.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -72,8 +69,6 @@
       "summary": "Ultra-lightweight 36-gram camera-free smart glasses with dual monochrome green micro-LED waveguides, magnesium-titanium temples, and multi-day battery life.",
       "differentiator": "Zero cameras and zero open-ear speakers mean G2 looks indistinguishable from luxury designer eyeglasses while projecting floating teleprompters, live captions, and Conversate AI notes.",
       "officialUrl": "https://www.evenrealities.com/",
-      "profileUrl": "https://fov44.com/unit/even-realities-g2/",
-      "imageUrl": "https://fov44.com/images/units/even-realities-g2.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -108,8 +103,6 @@
       "summary": "Google and Samsung\u2019s first wave of Android XR intelligent eyewear built with Warby Parker and Gentle Monster, centered around always-available Gemini Live vision and audio.",
       "differentiator": "Weighs just 41 grams with deep Android ecosystem hooks (Google Maps audio, Calendar, Live Translate) \u2014 while a sibling in-lens display edition is confirmed on Google\u2019s 2027 roadmap.",
       "officialUrl": "https://www.android.com/xr/",
-      "profileUrl": "https://fov44.com/unit/google-samsung-android-xr-glasses/",
-      "imageUrl": "https://fov44.com/images/units/google-samsung-android-xr-glasses.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -144,8 +137,6 @@
       "summary": "35-gram proactive AI glasses using a tiny top-frame DigiWindow projector that beams a private 3.5-inch floating micro-display above the wearer\u2019s right eye without waveguides.",
       "differentiator": "Because DigiWindow skips thick etched waveguides altogether, any local optician can fit ordinary prescription lenses into Halliday frames with zero optical rainbow artifacts.",
       "officialUrl": "https://hallidayglobal.com/",
-      "profileUrl": "https://fov44.com/unit/halliday-glasses/",
-      "imageUrl": "https://fov44.com/images/units/halliday-glasses.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -180,8 +171,6 @@
       "summary": "Second-generation display-free Ray-Ban Meta AI glasses with double the battery life, sharper 3K Ultra HD POV video capture, and continuous Meta AI conversation.",
       "differentiator": "The category volume leader \u2014 zero display bulk, 8 hours of mixed daily wear, and instant availability at thousands of optical shops worldwide with Transitions and Rx lenses.",
       "officialUrl": "https://www.meta.com/ai-glasses/",
-      "profileUrl": "https://fov44.com/unit/meta-ray-ban-gen-2/",
-      "imageUrl": "https://fov44.com/images/units/meta-ray-ban-gen-2.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -216,8 +205,6 @@
       "summary": "Sport-tuned Meta AI eyewear pairing Oakley PRIZM wrap-around performance optics with a centered 3K action camera, Garmin/Strava voice telemetry, and wind-resistant audio.",
       "differentiator": "Built specifically for cyclists, runners, and skiers who want hands-free pace readouts and stabilized 3K POV capture in rugged PRIZM lenses.",
       "officialUrl": "https://www.oakley.com/",
-      "profileUrl": "https://fov44.com/unit/oakley-meta-hstn/",
-      "imageUrl": "https://fov44.com/images/units/oakley-meta-hstn.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -252,8 +239,6 @@
       "summary": "49-gram binocular green waveguide AI smart glasses combining a 12MP camera, Snapdragon AR1 silicon, and real-time multi-language subtitle projection.",
       "differentiator": "Unlike camera-free G2 or display-free Ray-Ban Gen 2, Rokid packs BOTH a 12MP camera AND dual micro-LED waveguide displays into a 49 g everyday frame.",
       "officialUrl": "https://global.rokid.com/",
-      "profileUrl": "https://fov44.com/unit/rokid-glasses/",
-      "imageUrl": "https://fov44.com/images/units/rokid-glasses.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -288,8 +273,6 @@
       "summary": "True standalone binocular full-color micro-LED waveguide AR glasses delivering 2,500 nits peak eye-box brightness in a 76-gram cable-free frame.",
       "differentiator": "Runs full binocular 3D full-color spatial navigation, live translation, and dual-camera SLAM completely untethered on Snapdragon AR1 Gen 1 without a pocket puck.",
       "officialUrl": "https://www.rayneo.com/",
-      "profileUrl": "https://fov44.com/unit/rayneo-x3-pro/",
-      "imageUrl": "https://fov44.com/images/units/rayneo-x3-pro.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -324,8 +307,6 @@
       "summary": "Aggressive sub-$300 camera AI glasses weighing 40 grams with electrochromic tint-shifting lenses, 8.6-hour battery endurance, and HyperOS smart-home control.",
       "differentiator": "Undercuts Ray-Ban Meta by $100 while adding one-tap 0.2-second electrochromic sunglasses dimming and direct USB-C charging built into the temple.",
       "officialUrl": "https://www.mi.com/",
-      "profileUrl": "https://fov44.com/unit/xiaomi-ai-glasses/",
-      "imageUrl": "https://fov44.com/images/units/xiaomi-ai-glasses.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -360,8 +341,6 @@
       "summary": "Hackable 40-gram open-source AI glasses featuring a color micro-OLED optical prism, bone-conduction audio, 14-hour battery, and Noa conversational memory.",
       "differentiator": "Fully open-source firmware and \"Vibe Mode\" let developers generate custom micro-apps by voice and point the glasses at any self-hosted or cloud LLM API.",
       "officialUrl": "https://brilliant.xyz/",
-      "profileUrl": "https://fov44.com/unit/brilliant-labs-halo/",
-      "imageUrl": "https://fov44.com/images/units/brilliant-labs-halo.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -396,8 +375,6 @@
       "summary": "49-gram open-AI smart glasses co-developed with ZEISS optics that let users choose freely between Google Gemini, OpenAI GPT, and local privacy-first voice routing.",
       "differentiator": "Standout privacy posture and multi-model freedom \u2014 never locks you into one walled-garden assistant while shipping in four translucent colorways with ZEISS sun lenses.",
       "officialUrl": "https://www.vive.com/",
-      "profileUrl": "https://fov44.com/unit/htc-vive-eagle/",
-      "imageUrl": "https://fov44.com/images/units/htc-vive-eagle.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -432,8 +409,6 @@
       "summary": "Apple\u2019s eagerly anticipated lightweight everyday smart glasses (codename N50 / N401), engineered around custom Apple Watch-class silicon, Visual Intelligence cameras, and iPhone offloading.",
       "differentiator": "Supply-chain reports indicate Apple\u2019s first generation skips heavy AR waveguides to hit sub-45 g all-day comfort and tight iPhone + AirPods + Siri Visual Intelligence integration.",
       "officialUrl": "https://www.apple.com/apple-vision-pro/",
-      "profileUrl": "https://fov44.com/unit/apple-glasses-n50/",
-      "imageUrl": "https://fov44.com/images/units/apple-glasses-n50.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -468,8 +443,6 @@
       "summary": "The commercial consumer successor to Meta\u2019s landmark 70\u00b0 silicon-carbide Orion prototype \u2014 pairing true holographic spatial computing with an sEMG neural wristband and pocket wireless compute puck.",
       "differentiator": "Redesigns Orion\u2019s optical engine to shrink weight and bill-of-materials cost from ~$10K prototypes down toward a shippable prosumer price point while preserving wide-FoV holographic AR.",
       "officialUrl": "https://about.fb.com/news/2024/09/introducing-orion-our-first-true-augmented-reality-glasses/",
-      "profileUrl": "https://fov44.com/unit/meta-orion-consumer/",
-      "imageUrl": "https://fov44.com/images/units/meta-orion-consumer.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -504,8 +477,6 @@
       "summary": "Google\u2019s flagship optical see-through Android XR glasses co-engineered with XREAL \u2014 packing a record 70\u00b0 field of view, 6DoF hand tracking, and a tethered Snapdragon XR2+ compute puck.",
       "differentiator": "Delivers true multi-window spatial computing and full Google Play Android XR apps inside a ~75-gram sunglasses silhouette instead of a 545-gram ski-goggle headset.",
       "officialUrl": "https://www.xreal.com/",
-      "profileUrl": "https://fov44.com/unit/xreal-project-aura/",
-      "imageUrl": "https://fov44.com/images/units/xreal-project-aura.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -540,8 +511,6 @@
       "summary": "Snap\u2019s lighter, slimmer consumer evolution of its standalone Snap OS Spectacles \u2014 fully untethered 6DoF see-through AR glasses with liquid-crystal waveguides and hand tracking.",
       "differentiator": "Drops the bulky 226 g Gen-5 developer chassis and $99/month lease in favor of a wearable consumer frame backed by two years of real Lens Studio spatial apps.",
       "officialUrl": "https://www.spectacles.com/",
-      "profileUrl": "https://fov44.com/unit/snap-specs-consumer/",
-      "imageUrl": "https://fov44.com/images/units/snap-specs-consumer.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -576,8 +545,6 @@
       "summary": "Amazon Lab126\u2019s consumer monocular full-color waveguide AR glasses (\"Jayhawk\"), spinning out of the company\u2019s field-tested \"Amelia\" delivery driver smart glasses.",
       "differentiator": "Real-world battery and durability lessons from thousands of Amazon last-mile logistics pilots directly feed into a sleek Alexa+ consumer HUD frame.",
       "officialUrl": "https://www.aboutamazon.com/",
-      "profileUrl": "https://fov44.com/unit/amazon-jayhawk-glasses/",
-      "imageUrl": "https://fov44.com/images/units/amazon-jayhawk-glasses.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -612,8 +579,6 @@
       "summary": "Untethered 1080p full-color binocular waveguide AR glasses running full Android apps natively on-glasses with a 36\u00b0 FoV and bundled spatial control ring.",
       "differentiator": "One of the first completely cable-free consumer frames to reach crisp 1080p full-color binocular micro-OLED array waveguides at under $800.",
       "officialUrl": "https://www.inmolens.com/",
-      "profileUrl": "https://fov44.com/unit/inmo-air3/",
-      "imageUrl": "https://fov44.com/images/units/inmo-air3.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -648,8 +613,6 @@
       "summary": "Samsung and Google\u2019s flagship Android XR spatial headset featuring dual 4K Micro-OLED panels (29M pixels total), 109\u00b0 horizontal FoV, iris unlock, and native Gemini Live.",
       "differentiator": "Delivers higher pixel count than Apple Vision Pro at half the price ($1,799 vs $3,499) while weighing 545 grams with full Google Play Android app compatibility.",
       "officialUrl": "https://www.samsung.com/",
-      "profileUrl": "https://fov44.com/unit/samsung-galaxy-xr/",
-      "imageUrl": "https://fov44.com/images/units/samsung-galaxy-xr.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -684,8 +647,6 @@
       "summary": "Second-generation Apple Vision Pro upgraded with the M5 chip, 120Hz Micro-OLED refresh support, 10% sharper foveated rendering, and the balanced Dual Knit Band.",
       "differentiator": "Remains the gold standard for virtual Mac desktop clarity, on-device spatial AI rendering, and eye-plus-pinch UI precision across visionOS.",
       "officialUrl": "https://www.apple.com/apple-vision-pro/",
-      "profileUrl": "https://fov44.com/unit/apple-vision-pro-m5/",
-      "imageUrl": "https://fov44.com/images/units/apple-vision-pro-m5.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -720,8 +681,6 @@
       "summary": "Best-in-class USB-C spatial display glasses featuring XREAL\u2019s custom X1 co-processor for native 3DoF screen pinning on ANY laptop, Steam Deck, or iPhone without software.",
       "differentiator": "Flat-prism optical engine expands FoV to 57\u00b0 while eliminating bottom glare \u2014 and built-in X1 silicon locks a rock-steady 120Hz virtual monitor in mid-air at 3ms latency.",
       "officialUrl": "https://us.shop.xreal.com/",
-      "profileUrl": "https://fov44.com/unit/xreal-one-pro/",
-      "imageUrl": "https://fov44.com/images/units/xreal-one-pro.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -756,8 +715,6 @@
       "summary": "Ultra-bright 1,250-nit 1200p Micro-OLED XR glasses with built-in myopia dials (-4.0D), triple front cameras for 6DoF tracking, and real-time 2D-to-3D AI conversion.",
       "differentiator": "Only flagship display glasses pairing 1200p vertical resolution (ideal for coding/text) with built-in myopia focus wheels so nearsighted buyers skip custom Rx inserts.",
       "officialUrl": "https://www.viture.com/",
-      "profileUrl": "https://fov44.com/unit/viture-luma-ultra/",
-      "imageUrl": "https://fov44.com/images/units/viture-luma-ultra.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -792,8 +749,6 @@
       "summary": "Value champion of portable XR display glasses \u2014 tandem HueView Micro-OLED screens at 120Hz and 650 nits for $269, turning any phone or handheld into a 201-inch cinema.",
       "differentiator": "Under half the price of XREAL One Pro while delivering punchy tandem-OLED contrast, 3840Hz PWM eye-comfort dimming, and whisper-mode directional audio.",
       "officialUrl": "https://www.rayneo.com/",
-      "profileUrl": "https://fov44.com/unit/rayneo-air-3s/",
-      "imageUrl": "https://fov44.com/images/units/rayneo-air-3s.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -828,8 +783,6 @@
       "summary": "The $299 mainstream mixed-reality benchmark powered by Snapdragon XR2 Gen 2 with full-color passthrough, Horizon OS multi-window productivity, and Touch Plus controllers.",
       "differentiator": "Unbeatable price-to-compute ratio for standalone mixed reality and spatial web browsing \u2014 acts as the baseline comparison against $600\u2013$3,499 XR glasses.",
       "officialUrl": "https://www.meta.com/quest/quest-3s/",
-      "profileUrl": "https://fov44.com/unit/meta-quest-3s/",
-      "imageUrl": "https://fov44.com/images/units/meta-quest-3s.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -864,8 +817,6 @@
       "summary": "World\u2019s first mass-market surface electromyography (sEMG) neural interface wristband \u2014 reads sub-millimeter electrical motor signals traveling from your brain to your fingers.",
       "differentiator": "Lets you scroll feeds, pinch-click menus, adjust volume by twisting your wrist, and even silently handwrite text replies on your thigh or table with zero voice commands.",
       "officialUrl": "https://www.meta.com/smart-glasses/",
-      "profileUrl": "https://fov44.com/unit/meta-neural-band/",
-      "imageUrl": "https://fov44.com/images/units/meta-neural-band.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -900,8 +851,6 @@
       "summary": "Featherweight aluminum magnetic lapel-clip AI memory wearable with 100-hour battery life, beamforming dual microphones, and consent-aware meeting transcription.",
       "differentiator": "At $99 and 100 hours between charges, Limitless Pendant delivers the cleanest frictionless wearable audio capture for founders and researchers who skip camera glasses.",
       "officialUrl": "https://www.limitless.ai/",
-      "profileUrl": "https://fov44.com/unit/limitless-pendant/",
-      "imageUrl": "https://fov44.com/images/units/limitless-pendant.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -936,8 +885,6 @@
       "summary": "Fully open-source $89 AI necklace and magnetic patch wearable with an open App Store of 250+ community plugins, custom webhooks, and self-hosted LLM support.",
       "differentiator": "Every schematic, firmware repo, and backend pipeline is open source on GitHub \u2014 ideal for builders connecting real-world audio context into local models or automations.",
       "officialUrl": "https://www.omi.me/",
-      "profileUrl": "https://fov44.com/unit/omi-ai-wearable/",
-      "imageUrl": "https://fov44.com/images/units/omi-ai-wearable.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -972,8 +919,6 @@
       "summary": "16.6-gram wearable AI voice capsule configurable as a wristband, magnetic pin, necklace, or clip \u2014 engineered for structured 112-language transcripts and mind-map summaries.",
       "differentiator": "Four-way modular mounting and Apple Find My tracking make NotePin the most polished everyday voice capture tool for doctors, consultants, and students.",
       "officialUrl": "https://www.plaud.ai/",
-      "profileUrl": "https://fov44.com/unit/plaud-notepin/",
-      "imageUrl": "https://fov44.com/images/units/plaud-notepin.webp",
       "lastVerified": "2026-12-12"
     },
     {
@@ -1008,8 +953,6 @@
       "summary": "All-titanium recessed-sensor smart ring with 18-path Smart Sensing, 8-day battery life, and Oura Advisor generative health coaching \u2014 the stealth biometric companion to smart glasses.",
       "differentiator": "Eliminates inner sensor bumps completely while delivering clinical-grade sleep, HRV, temperature, and daytime stress biometrics in a 3.3\u20135.2 gram titanium ring.",
       "officialUrl": "https://ouraring.com/",
-      "profileUrl": "https://fov44.com/unit/oura-ring-4/",
-      "imageUrl": "https://fov44.com/images/units/oura-ring-4.webp",
       "lastVerified": "2026-12-12"
     }
   ]
